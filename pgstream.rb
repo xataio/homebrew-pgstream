@@ -5,21 +5,21 @@
 class Pgstream < Formula
   desc "PostgreSQL replication with DDL changes"
   homepage "https://www.xata.io"
-  version "1.6.0"
+  version "1.7.0"
   license "Apache-2.0"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/xataio/pgstream/releases/download/v1.6.0/pgstream.macos.amd64"
-      sha256 "cb5da31b82d383db46ab0d2e160a04db4e9cff60ee81ccc884ee94e6d32a6868"
+      url "https://github.com/xataio/pgstream/releases/download/v1.7.0/pgstream.macos.amd64"
+      sha256 "4418a9934d0adfe18523a24644762cf99dfd126f96d1870f05634b2cf6e8bbca"
 
       define_method(:install) do
         bin.install "pgstream.macos.amd64" => "pgstream"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/xataio/pgstream/releases/download/v1.6.0/pgstream.macos.arm64"
-      sha256 "8fe840c9923a12b713b8574303bafcfe52c5ad05dcd15960c633b7e34cb99073"
+      url "https://github.com/xataio/pgstream/releases/download/v1.7.0/pgstream.macos.arm64"
+      sha256 "07b06e4ebd58fc6af02fc9615ed3ce68d6d7cd92e0fc2e4c51a9bf3b8ad8ae46"
 
       define_method(:install) do
         bin.install "pgstream.macos.arm64" => "pgstream"
@@ -29,15 +29,15 @@ class Pgstream < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/xataio/pgstream/releases/download/v1.6.0/pgstream.linux.amd64"
-      sha256 "f9da5d0c299139db5236b63bdbd5cc20f6e1267db989c51d6444f429150c158b"
+      url "https://github.com/xataio/pgstream/releases/download/v1.7.0/pgstream.linux.amd64"
+      sha256 "f861de8223a5e42ccaa7205ef936c8e02d62a3e27384b4ae114a6578f74adcd8"
       define_method(:install) do
         bin.install "pgstream.linux.amd64" => "pgstream"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/xataio/pgstream/releases/download/v1.6.0/pgstream.linux.arm64"
-      sha256 "cd4cca3a4b6bd705a762bfdfcd1ac99c01189ec39048d607854e1068df40f969"
+      url "https://github.com/xataio/pgstream/releases/download/v1.7.0/pgstream.linux.arm64"
+      sha256 "049f2bf24b83c61c638212e76578f0b8c7a694c071fe67275d001df2a1ad7943"
       define_method(:install) do
         bin.install "pgstream.linux.arm64" => "pgstream"
       end
